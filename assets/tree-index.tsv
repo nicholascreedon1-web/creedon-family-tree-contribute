@@ -1,0 +1,387 @@
+id	name	born	died	father	mother	status
+creedon-richard-1927	Richard Singleton Creedon	abt 1927	2002	creedon-john-h	singleton-mary	confirmed
+creedon-john-h	John Herbert Creedon	1892-07-10 Boston, Massachusetts	1961-12-07 West Haven, Connecticut		creeden-hannah-u	confirmed
+singleton-mary	Mary E. Singleton	1902		singleton-benjamin-1864	cooke-elizabeth-1874	confirmed
+singleton-benjamin-1864	Benjamin Richard Singleton	1864-04-13	1927-08-22 Waterbury, Connecticut	singleton-richard-vickers-1834	starr-mary-flack-1836	confirmed
+cooke-elizabeth-1874	Elizabeth C. Cooke	1868-05 at sea, or Middletown, Connecticut	1945-02-14 Waterbury, Connecticut	cooke-thomas-1845		confirmed
+singleton-donald-r	Donald B. Singleton	1895-01		singleton-benjamin-1864	cooke-elizabeth-1874	confirmed
+singleton-sidney-c	Sidney C. Singleton	1896-04		singleton-benjamin-1864	cooke-elizabeth-1874	confirmed
+singleton-marshall-1899	Marshall Starr Singleton	1899-09	Waterbury, Connecticut	singleton-benjamin-1864	cooke-elizabeth-1874	open
+singleton-katherine-1904	Katherine Singleton	1904	1917 Waterbury, Connecticut	singleton-benjamin-1864	cooke-elizabeth-1874	open
+cooke-frank-u	Frank N. Cooke			cooke-thomas-1845	cooke-jane-1849	confirmed
+cooke-george-u	George L. Cooke	abt 1876 Connecticut		cooke-thomas-1845	cooke-jane-1849	confirmed
+cooke-maud-u	Maud A. Cooke			cooke-thomas-1845	cooke-jane-1849	confirmed
+starr-mary-flack-1836	Mary Flack Starr	1836-12-25 Middletown, Connecticut	1894-05-04	starr-samuel-1802	wright-martha-1804	compiled
+singleton-richard-vickers-1834	Richard Vickers Singleton	1834-01-17 Philadelphia, Pennsylvania	1872-11-14	singleton-john-sutliff-u	vickers-margaret-u	compiled
+singleton-william-edgar-1855	William Edgar Singleton	1855-07-18		singleton-richard-vickers-1834	starr-mary-flack-1836	compiled
+singleton-george-starr-1857	George Starr Singleton	1857-07-23	1872-04-26	singleton-richard-vickers-1834	starr-mary-flack-1836	compiled
+singleton-john-sutliff-u	John Sutliff Singleton					compiled
+vickers-margaret-u	Margaret Vickers					compiled
+starr-samuel-1802	Samuel Starr	1802-12-11 Middletown, Connecticut	1861-08-02	starr-samuel-tallman-1780	atkins-lydia-coe-1779	compiled
+wright-martha-1804	Martha Wright	1804-11-07 Northampton, Massachusetts	1843-07-29	wright-josiah-u	cornish-amy-u	compiled
+wright-josiah-u	Josiah Wright					compiled
+cornish-amy-u	Amy Cornish					compiled
+starr-samuel-tallman-1780	Samuel Tallman Starr	1780-04-27 Middletown, Connecticut	1820-11-26	starr-william-1747	tallman-hannah-1746	compiled
+atkins-lydia-coe-1779	Lydia Coe Atkins	1779-09-25 Middletown, Connecticut	1862-11-03	atkins-benjamin-u	ward-lydia-u	compiled
+atkins-benjamin-u	Benjamin Atkins					compiled
+ward-lydia-u	Lydia Ward					compiled
+starr-william-1747	William Starr	1747-04-03 New London, Connecticut	1825-01-24	starr-daniel-1712	hempstead-elizabeth-1714	compiled
+tallman-hannah-1746	Hannah Tallman	1746-10-30 New London, Connecticut	1814-11-12	tallman-samuel-u	manwaring-hannah-u	compiled
+tallman-samuel-u	Samuel Tallman					compiled
+manwaring-hannah-u	Hannah Manwaring	bapt 1716-04 New London, Connecticut		manwaring-oliver-1679	hough-hannah-u	compiled
+starr-daniel-1712	Daniel Starr	1712-06-15 New London, Connecticut	1767-06-06	starr-benjamin-1679	latham-lydia-u	compiled
+hempstead-elizabeth-1714	Elizabeth Hempstead	1714-04-27 New London, Connecticut	1776-11-23	hempstead-joshua-u	bailey-abigail-1677	confirmed
+hempstead-joshua-u	Joshua Hempstead	1678-09-01 New London, Connecticut	1758-12-22 New London, Connecticut	hempstead-joshua-1649	larrabee-elizabeth-1653	confirmed
+starr-benjamin-1679	Benjamin Starr	1679-04-15 Middletown, Connecticut	1753-08-23	starr-comfort-1644	weld-marah-1646	compiled
+latham-lydia-u	Lydia Latham		1747-05-17	latham-joseph-u		compiled
+latham-joseph-u	Joseph Latham			latham-cary-1613	masters-elizabeth-u	compiled
+starr-comfort-1644	Comfort Starr	1644 Scituate, Massachusetts	1693-10-18 Middletown, Connecticut	starr-thomas-u	rachel-u-starr	compiled
+weld-marah-1646	Marah Weld	bapt 1646-08-02 Roxbury, Massachusetts		weld-joseph-u	barbara-u-weld	compiled
+weld-joseph-u	Joseph Weld	bef 1599 Sudbury, Suffolk, England	1646-10 Roxbury, Massachusetts	weld-edmund-1560	brewster-amye-u	compiled
+barbara-u-weld	Barbara (probably Clapp)	abt 1614	1655-04-15	clapp-nicholas-1568	unknown-elizabeth-clapp	compiled
+starr-thomas-u	Thomas Starr	England	bef 1658-10-19	starr-comfort-1589	watts-elizabeth-u	compiled
+rachel-u-starr	Rachel (surname unknown)					compiled
+starr-comfort-1589	Comfort Starr	bapt 1589-07-06 Cranbrook, Kent, England	1660-01-02 Boston, Massachusetts	starr-thomas-1565	unknown-susan-u	compiled
+watts-elizabeth-u	Elizabeth Watts	abt 1595	1658-06-25 Boston, Massachusetts			open
+leader-william-john-sr	William John Leader Sr.	1902	1987	leader-daniel-1872	gross-almeda-1878	confirmed
+morse-kathleen-1904	Kathleen M. Morse	1904		morse-walter-1876	stanwood-nellie-kimball-u	confirmed
+leader-jacquelyn-u	Jacquelyn Leader McKenzie	1925	bef 2021	leader-william-john-sr	morse-kathleen-1904	confirmed
+leader-william-john-1927	William John Leader Jr.	1927	2021	leader-william-john-sr	morse-kathleen-1904	confirmed
+leader-thomas-u	Thomas M. Leader		bef 2021	leader-william-john-sr	morse-kathleen-1904	confirmed
+morse-walter-1876	Walter G. Morse	1876-01-31 Rumford, Maine		morse-james-smith-1850	colby-lydia-augusta-u	confirmed
+stanwood-nellie-kimball-u	Nellie Kimball Stanwood			stanwood-albert-linscott-1852	kimball-ellen-j-1856	confirmed
+morse-james-stanwood-1907	James Stanwood Morse	1907-02-06	1934-01-06	morse-walter-1876	stanwood-nellie-kimball-u	confirmed
+morse-james-smith-1850	James Smith Morse	1850-02-28 Rumford, Maine		morse-william-munroe-1816	elliot-betsey-1824	compiled
+colby-lydia-augusta-u	Lydia Augusta Colby	1854-10-24 Rumford, Maine	abt 1915	colby-timothy-d-1825	martin-hannah-w-1824	compiled
+morse-william-munroe-1816	William Munroe Morse	1816	1868-08-08 Rumford, Maine	morse-william-1777	wood-sally-1780	compiled
+elliot-betsey-1824	Betsey Elliot	1824-05-21	1903	elliot-cotton-1778	moor-gratia-u	compiled
+morse-william-1777	William Morse	1777-03-17 Northborough, Massachusetts	1853-06 Rumford, Maine	morse-samuel-1738	rice-mary-u	compiled
+wood-sally-1780	Sally Wood	1780-12	1865-02-09 Rumford, Maine	wood-william-u	how-susanna-u	compiled
+morse-samuel-1738	Samuel Morse		1809-10-17	morse-zachariah-1699	whitney-huldah-u	compiled
+rice-mary-u	Mary Rice	1746-08-30		rice-jesse-1709	beulah-u-rice	confirmed
+morse-jesse-u	Jesse Morse	1785		morse-samuel-1738	rice-mary-u	compiled
+morse-zachariah-1699	Zachariah Morse	1699-08-12 Watertown, Massachusetts	bef 1735	morse-joseph-1671	sawtell-elizabeth-u	open
+whitney-huldah-u	Huldah Whitney			whitney-benjamin-1643	poor-mary-u	open
+morse-joseph-1671	Joseph Morse	1671-08-25 Watertown, Massachusetts	1709-06-24 Guilford, Connecticut	morse-john-1639	stearns-abigail-u	open
+sawtell-elizabeth-u	Elizabeth Sawtell					open
+morse-john-1639	John Morse	1639-02-28	1702-07-23 Watertown, Massachusetts	morse-joseph-1610	pierce-hester-u	open
+stearns-abigail-u	Abigail Stearns		1690-10	stearns-isaac-d1671	barker-mary-d1677	open
+morse-joseph-1610	Joseph Morse	abt 1610 England		morse-joseph-d1646	dorothy-u-morse	open
+pierce-hester-u	Hester Pierce			pierce-john-u	elizabeth-u-pierce	open
+pierce-john-u	John Pierce					open
+elizabeth-u-pierce	Elizabeth (surname unknown)					open
+morse-joseph-d1646	Joseph Morse		1646			open
+dorothy-u-morse	Dorothy (surname unknown)					open
+whitney-benjamin-1643	Benjamin Whitney	1643-06-06 Watertown, Massachusetts	1723	whitney-john-1592	elinor-u-whitney	open
+poor-mary-u	Mary Poor					open
+whitney-john-1592	John Whitney	bapt 1592-07-20 Westminster, London	1673-06-01 Watertown, Massachusetts	whitney-thomas-u	bray-mary-u	open
+elinor-u-whitney	Elinor (surname unknown)					open
+whitney-thomas-u	Thomas Whitney					open
+bray-mary-u	Mary Bray					open
+rice-jesse-1709	Jesse Rice	1709-11-08 Marlborough, Massachusetts	1771-08-12	rice-joseph-u	kerley-mercy-u	confirmed
+beulah-u-rice	Beulah (surname possibly Hubbard)					compiled
+rice-jesse-u	Dr. Jesse Rice			rice-jesse-1709	beulah-u-rice	compiled
+rice-joseph-u	Joseph Rice	1671		rice-joseph-1637	beers-mary-u	compiled
+kerley-mercy-u	Mercy Kerley			kerley-henry-u	ward-elizabeth-u	compiled
+rice-joseph-1637	Joseph Rice	1637	1711	rice-edmund-1594	frost-thomasine-u	compiled
+rice-edmund-1594	Edmund Rice	abt 1594	1663			compiled
+stanwood-albert-linscott-1852	Albert Linscott Stanwood	1852-11-25 Brunswick, Maine	1930	stanwood-nathaniel-1821	linscott-eliza-jane-u	compiled
+kimball-ellen-j-1856	Ellen J. Kimball	1856	1925			compiled
+stanwood-nathaniel-1821	Nathaniel Stanwood	1821-01-12 Brunswick, Maine		stanwood-james-1791	dunning-joanna-u	compiled
+linscott-eliza-jane-u	Eliza Jane Linscott		1891-04-07 Portland, Maine			compiled
+stanwood-james-1791	James Stanwood	1791-12-26 Brunswick, Maine	1825-10-10	stanwood-james-1763	chase-margaret-u	compiled
+dunning-joanna-u	Joanna Dunning	1795-03-10 Brunswick, Maine	1850-04-01	dunning-david-u		compiled
+dunning-david-u	David Dunning					compiled
+stanwood-james-1763	James Stanwood	1763-02-28	1841-03-23	stanwood-william-1727	reed-elizabeth-u	compiled
+chase-margaret-u	Margaret Chase	abt 1767	1807-05-31	chase-judah-d1804	margaret-chase-wife-u	compiled
+stanwood-william-1727	William Stanwood	1727-04-17 Brunswick, Maine	1797-07-17 Brunswick, Maine	stanwood-ebenezer-1695	jane-u-stanwood	compiled
+reed-elizabeth-u	Elizabeth Reed		1819-10-06			compiled
+stanwood-ebenezer-1695	Ebenezer Stanwood	1695-07-20 Gloucester, Massachusetts	1772-07-21 Brunswick, Maine	stanwood-samuel-1658	pressey-hannah-u	compiled
+jane-u-stanwood	Jane (surname unknown)	abt 1705	1772-04-30			compiled
+stanwood-samuel-1658	Samuel Stanwood	1658-03-05 Gloucester, Massachusetts	1726	stanwood-philip-d1672	stanwood-jane-u	compiled
+pressey-hannah-u	Hannah Pressey	1668-09-29 Amesbury, Massachusetts		pressey-john-1639	gouge-mary-1645	compiled
+stanwood-philip-d1672	Philip Stanwood		1672-08-07			compiled
+colby-timothy-d-1825	Timothy D. Colby	1825-06-27	1890	colby-david-1789	elliot-judith-1791	compiled
+martin-hannah-w-1824	Hannah W. Martin	1824-02-28	abt 1912	martin-henry-1798	flanders-sarah-1800	compiled
+colby-david-1789	David Colby	1789 Concord, New Hampshire	1872-10-02 Bethel, Maine	colby-joseph-1739	molly-u-colby	compiled
+elliot-judith-1791	Judith Elliot	1791-09-08	1864-07-29 Rumford, Maine	elliot-joseph-u	goodwin-lydia-u	compiled
+colby-joseph-1739	Joseph Colby	1739-04-13 Amesbury, Massachusetts		colby-joseph-1707	warren-abigail-u	compiled
+molly-u-colby	Molly (surname unknown)					compiled
+colby-joseph-1707	Joseph Colby	1707-07-30 Amesbury, Massachusetts		colby-joseph-1680	bartlett-anne-1684	compiled
+warren-abigail-u	Abigail Warren					compiled
+colby-joseph-1680	Joseph Colby	1680-08-01	bef 1754-03-14 Hampstead, New Hampshire	colby-john-u	eldridge-sarah-u	compiled
+bartlett-anne-1684	Anne Bartlett	1684-03-29 Newbury, Massachusetts	1721-10-24 Amesbury, Massachusetts	bartlett-christopher-u	weed-deborah-u	compiled
+bartlett-christopher-u	Christopher Bartlett	1655-06-11	bef 1711-04-14	bartlett-christopher-1624	mary-bartlett-d1660	compiled
+weed-deborah-u	Deborah Weed	1659-06-15 Salisbury, Massachusetts	1726-06-06 Amesbury, Massachusetts	weed-john-d1689	winsley-deborah-1629	compiled
+colby-john-u	John Colby	1656-11-19	1719	colby-john-1633	hoyt-frances-1636	compiled
+eldridge-sarah-u	Sarah Eldridge		1692-07			compiled
+colby-anthony-u	Anthony Colby	bapt 1605-09-08 Horbling, Lincolnshire, England	1661-02-11 Salisbury, Massachusetts			compiled
+martin-henry-1798	Henry Martin	1798	1872-11-15 Rumford, Maine	martin-john-1768	wheeler-hannah-u	compiled
+flanders-sarah-1800	Sarah Flanders	1800-04-17	1890-01-02	flanders-richard-1752	chandler-mary-1760	compiled
+martin-john-1768	John Martin	1768-07-30	1805-11-21 Rumford, Maine	martin-henry-d1821	kimball-esther-u	compiled
+wheeler-hannah-u	Hannah Wheeler			wheeler-jeremiah-u		compiled
+wheeler-jeremiah-u	Jeremiah Wheeler					compiled
+martin-henry-d1821	Henry Martin	abt 1739	1821-12-12			compiled
+kimball-esther-u	Esther Kimball					compiled
+elliot-cotton-1778	Cotton Elliot	1778-03-07	1860-05-05	elliot-benjamin-u	webster-abigail-u	compiled
+moor-gratia-u	Gratia Moor	1784-09-11 Bolton, Massachusetts	1869-10 Rumford, Maine	moor-aaron-1761	goss-salome-u	compiled
+elliot-benjamin-u	Benjamin Elliot					compiled
+webster-abigail-u	Abigail Webster					compiled
+elliot-joseph-u	Joseph Elliot	1743-08-06				compiled
+goodwin-lydia-u	Lydia Goodwin	1753-01-30				compiled
+colby-john-1633	John Colby	1633 Boston, Massachusetts	1674-02-06 Amesbury, Massachusetts	colby-anthony-u	susannah-colby-d1689	compiled
+susannah-colby-d1689	Susannah (maiden name unknown)		1689-07-08 Salisbury, Massachusetts			compiled
+hoyt-frances-1636	Frances Hoyt	abt 1636	1721-01-02 Amesbury, Massachusetts	hoyt-john-d1687	hoyt-frances-d1642	compiled
+hoyt-john-d1687	John Hoyt		1687-02-28 Amesbury, Massachusetts			compiled
+hoyt-frances-d1642	Frances (first wife of John Hoyt)		1642 Salisbury, Massachusetts			compiled
+bartlett-christopher-1624	Christopher Bartlett	1624-02-25 England	1670-03-15 Newbury, Massachusetts	bartlett-richard-d1647		compiled
+mary-bartlett-d1660	Mary (first wife of Christopher Bartlett)		1660-12-24 Newbury, Massachusetts			compiled
+bartlett-richard-d1647	Richard Bartlett	abt 1575	1647-05-25 Newbury, Massachusetts			compiled
+weed-john-d1689	John Weed	abt 1627 England	1689-03-15 Amesbury, Massachusetts			compiled
+winsley-deborah-1629	Deborah Winsley	abt 1629 Saxmundham, Suffolk, England	1695-04-20 Amesbury, Massachusetts	winsley-samuel-u	elmy-frances-u	compiled
+winsley-samuel-u	Samuel Winsley					compiled
+elmy-frances-u	Frances Elmy					compiled
+flanders-richard-1752	Richard Flanders	1752 South Hampton, New Hampshire	1841 Concord, New Hampshire	flanders-richard-1725	fowler-mary-u	open
+chandler-mary-1760	Mary Chandler	1760	1831			open
+flanders-richard-1725	Richard Flanders	1725-04-06 Salisbury, Massachusetts	1776 Concord, New Hampshire	flanders-philip-1682	smith-joanna-u	open
+fowler-mary-u	Mary Fowler					open
+flanders-philip-1682	Philip Flanders	1682-01-08 Salisbury, Massachusetts		flanders-stephen-1646	carter-abigail-u	open
+smith-joanna-u	Joanna Smith					open
+flanders-stephen-1646	Stephen Flanders Jr.	1646-03-08 Salisbury, Massachusetts	abt 1688 Salisbury, Massachusetts	flanders-stephen-d1684	jane-flanders-d1683	open
+carter-abigail-u	Abigail Carter			carter-thomas-u	mary-carter-u	open
+carter-thomas-u	Thomas Carter					open
+mary-carter-u	Mary (wife of Thomas Carter)					open
+flanders-stephen-d1684	Stephen Flanders		1684-06-27 Salisbury, Massachusetts			open
+jane-flanders-d1683	Jane (wife of Stephen Flanders)		1683-11-19 Salisbury, Massachusetts			open
+chase-judah-d1804	Judah Chase		1804 Brunswick, Maine			open
+margaret-chase-wife-u	Margaret (wife of Judah Chase)					open
+pressey-john-1639	John Pressey	abt 1639 England	1707-11-18 Amesbury, Massachusetts			open
+gouge-mary-1645	Mary (Marah) Gouge	abt 1645				open
+creedon-james-sutherland-1931	James Sutherland Creedon	1931	2014	creedon-john-h	singleton-mary	confirmed
+creedon-william-h-u	William H. Creedon		before 2014	creedon-john-h	singleton-mary	confirmed
+leader-daniel-1872	Daniel D. Leader	abt 1871-10 Lewiston, Maine	1923-03-28 Waterville, Maine	leader-william-mason-u	leader-anna-1845	confirmed
+gross-almeda-1878	Almeda Gross	abt 1876 Waldoboro, Maine	1969-04-11 Lewiston, Maine	gross-john-g-1838	genthner-betsy-u	confirmed
+leader-howard-john-1895	Howard John Leader	1895-04-23	1956-01-25		gross-almeda-1878	confirmed
+leader-marie-elinor-1903	Marie Elinor Leader	1903		leader-daniel-1872	gross-almeda-1878	confirmed
+leader-elizabeth-1913	Elizabeth Leader	1913	1993	leader-daniel-1872	gross-almeda-1878	confirmed
+leader-william-mason-u	William H. Leader	abt 1841 to 1844 Ireland	1918-10-07 Lewiston, Maine	leader-john-1803	tobin-ellen-1813	confirmed
+gross-john-g-1838	John G. Gross	1836-10 Maine		gross-jacob-1807	gross-elizabeth-u	confirmed
+genthner-betsy-u	Betsy A. Genthner	abt 1844 to 1850 Maine		genthner-isaac-1808	genthner-jane-u	confirmed
+gross-jacob-1807	Jacob Gross 2d	1805-05-28 Waldoboro, Maine	1885-05-25 Waldoboro, Maine	gross-johannes-georg-1767	walch-margaret-u	open
+gross-elizabeth-u	Elizabeth Wallace	abt 1802				open
+genthner-isaac-1808	Isaac Genthner 2d	abt 1807		genthner-john-andrew-1759	miller-catherine-1768	open
+genthner-jane-u	Jane Creamer	abt 1815		creamer-john-1763	siders-margaret-u	open
+stearns-isaac-d1671	Isaac Stearns		1671-06-19 Watertown, Massachusetts			open
+barker-mary-d1677	Mary Barker		1677-04-02	barker-john-u	barker-margaret-u	open
+barker-john-u	John Barker					open
+barker-margaret-u	Margaret (surname unknown)					open
+frost-thomasine-u	Thomasine Frost		1654-06-13 Sudbury, Massachusetts			compiled
+beers-mary-u	Mary Beers					compiled
+kerley-henry-u	Capt. Henry Kerley		1713-12-18 Marlborough, Massachusetts	kerley-william-u		compiled
+ward-elizabeth-u	Elizabeth Ward					open
+kerley-william-u	William Kerley		1670			compiled
+moor-aaron-1761	Aaron Moor	1761-11-07 Bolton, Massachusetts		moor-abraham-1717	silence-u-moor	compiled
+goss-salome-u	Salome Goss					compiled
+moor-abraham-1717	Abraham Moor	abt 1717 Lancaster, Massachusetts	1773-11-10 Bolton, Massachusetts	moore-jonathan-1669	sawyer-hannah-1677	compiled
+silence-u-moor	Silence (surname unknown)					compiled
+moore-jonathan-1669	Jonathan Moore	1669-05-19 Lancaster, Massachusetts	1742-02-06 Bolton, Massachusetts	moore-john-u	smith-ann-u	compiled
+sawyer-hannah-1677	Hannah Sawyer	1677-06-01	1765-05-01 Bolton, Massachusetts	sawyer-thomas-u		compiled
+moore-john-u	John Moore					compiled
+smith-ann-u	Ann Smith					compiled
+sawyer-thomas-u	Thomas Sawyer					compiled
+starr-thomas-d1594	Thomas Starr (mayor of New Romney)		New Romney, Kent, England			open
+starr-thomas-1565	Thomas Starr (of Cranbrook and Ashford)	abt 1565 New Romney, Kent, England		starr-thomas-d1594		compiled
+unknown-susan-u	Susan (surname unknown)					open
+weld-edmund-1560	Edmund Weld	abt 1560 Sudbury, Suffolk, England	bef 1608-05 Sudbury, Suffolk, England			compiled
+brewster-amye-u	Amye (Brewster) Weld					compiled
+clapp-nicholas-1568	Nicholas Clapp	abt 1568	1632			open
+unknown-elizabeth-clapp	Elizabeth (surname unknown) Clapp					open
+latham-cary-1613	Cary Latham	bapt 1613-11-10 Aldenham, Hertfordshire, England	1685 New London, Connecticut	latham-nicholas-u	newman-elizabeth-u	open
+masters-elizabeth-u	Elizabeth Masters			masters-john-u	unknown-jane-masters	open
+latham-nicholas-u	Nicholas Latham					open
+newman-elizabeth-u	Elizabeth Newman					open
+masters-john-u	John Masters					open
+unknown-jane-masters	Jane (surname unknown) Masters					open
+hempstead-joshua-1649	Joshua Hempstead (born 1649)	1649-06-18 New London, Connecticut	1688-08-16 New London, Connecticut	hempstead-robert-d1655	unknown-joanna-hempstead	compiled
+larrabee-elizabeth-1653	Elizabeth Larrabee	1653-01-23 Saybrook, Connecticut		larrabee-greenfield-u	browne-phebe-1620	compiled
+hempstead-robert-d1655	Robert Hempstead		1655 New London, Connecticut			compiled
+unknown-joanna-hempstead	Joanna (surname disputed) Hempstead					open
+larrabee-greenfield-u	Greenfield Larrabee		bef 1661			compiled
+browne-phebe-1620	Phebe Browne	1620	1664			compiled
+bailey-abigail-1677	Abigail Bailey	1677-05-15 Southold, New York	1716-08-05 New London, Connecticut	bailey-stephen-u	unknown-abigail-bailey	compiled
+bailey-stephen-u	Stephen Bailey					compiled
+unknown-abigail-bailey	Abigail (surname unknown) Bailey					compiled
+manwaring-oliver-1679	Oliver Manwaring Jr.	1679-02-02	1754-10-09	manwaring-oliver-1634	raymond-hannah-1643	open
+hough-hannah-u	Hannah Hough			hough-john-1655	post-sarah-1659	open
+manwaring-oliver-1634	Oliver Manwaring	1634-03-16 Dawlish, Devon, England	1723-11-03 New London, Connecticut			open
+raymond-hannah-1643	Hannah Raymond	bapt 1643-02-12 Salem, Massachusetts	1717-12-18 New London, Connecticut	raymond-richard-u	unknown-judith-raymond	open
+raymond-richard-u	Richard Raymond	abt 1602	1692			open
+unknown-judith-raymond	Judith (surname unknown) Raymond					open
+hough-john-1655	John Hough	1655-10-17 New London, Connecticut	1715-08-26 Norwich, Connecticut	hough-william-1619	calkin-sarah-1627	open
+post-sarah-1659	Sarah Post	1659-11-06 Saybrook, Connecticut		post-john-1629	hyde-hester-u	open
+hough-william-1619	William Hough	abt 1619	1683			open
+calkin-sarah-1627	Sarah Calkin	bapt 1627-05-06 Waverton, Cheshire, England	1683	calkin-hugh-1603	unknown-ann-calkin	open
+calkin-hugh-1603	Hugh Calkin	bapt 1603-04-08 Waverton, Cheshire, England	1690	calkin-rowland-u	payne-ellen-u	open
+unknown-ann-calkin	Ann (surname unknown) Calkin					open
+calkin-rowland-u	Rowland Calkin					open
+payne-ellen-u	Ellen Payne					open
+post-john-1629	John Post	bapt 1629-09-13 Otham, Kent, England	1710-11-27 Norwich, Connecticut	post-stephen-1604	panton-elinor-u	open
+hyde-hester-u	Hester Hyde		1703			open
+post-stephen-1604	Stephen Post	1604	1659			open
+panton-elinor-u	Elinor Panton					open
+stanwood-jane-u	Jane (wife of Philip Stanwood)					compiled
+cooke-thomas-1845	Thomas Cooke	abt 1844-07 England	1898-09-07 Middletown, Connecticut	cooke-john-u		confirmed
+cooke-jane-1849	Jane (wife of Thomas Cooke)	abt 1849 England	1903-06-02 Middletown, Connecticut			confirmed
+cooke-caroline-u	Caroline R. Cooke			cooke-thomas-1845	cooke-jane-1849	confirmed
+cooke-harriet-u	Harriet A. Cooke			cooke-thomas-1845	cooke-jane-1849	confirmed
+cooke-jennie-u	Jennie B. Cooke			cooke-thomas-1845	cooke-jane-1849	confirmed
+singleton-harold-1890	Harold Richard Singleton	1890-06	1901-07-05 Waterbury, Connecticut	singleton-benjamin-1864	cooke-elizabeth-1874	confirmed
+wood-william-u	William Wood					open
+how-susanna-u	Susanna How		1786-03-06 Westborough, Massachusetts			open
+leader-anna-1845	Hannah Sullivan	abt 1842 to 1849 Ireland	1918-04-14 Lewiston, Maine	osullivan-m-u		confirmed
+leader-william-a-1865	William A. Leader	abt 1865 Maine		leader-william-mason-u	leader-anna-1845	confirmed
+leader-richard-f-1867	Richard F. Leader	abt 1867 Maine		leader-william-mason-u	leader-anna-1845	confirmed
+leader-john-j-1869	John J. Leader	abt 1869 Maine		leader-william-mason-u	leader-anna-1845	confirmed
+leader-mary-e-1871	Mary E. Leader	abt 1871 Maine		leader-william-mason-u	leader-anna-1845	confirmed
+leader-george-1875	George Leader	abt 1875 Maine		leader-william-mason-u	leader-anna-1845	confirmed
+leader-ellen-1877	Ellen "Nellie" Leader	abt 1877 Maine		leader-william-mason-u	leader-anna-1845	confirmed
+leader-edward-j-1879	Edward J. Leader	1879-12 Lewiston, Maine	1961-12-30 Lewiston, Maine	leader-william-mason-u	leader-anna-1845	confirmed
+gross-johannes-georg-1767	Johannes Georg Gross	1767-05-02 Broad Bay (now Waldoboro, Maine)	1842-07-11	gross-john-peter-1745		open
+walch-margaret-u	Margaret Walch					open
+gross-john-peter-1745	John Peter Gross	1745	bef 1814	gross-johann-georg-1706	gross-anna-catharina-u	open
+gross-johann-georg-1706	Johann Georg Gross	abt 1706	abt 1781	gross-johann-martin-1679		open
+gross-anna-catharina-u	Anna Catharina (wife of Johann Georg Gross)					open
+gross-johann-martin-1679	Johann Martin Gross	1679-02-01 Erlangen, Germany	1768-02-11 Broad Bay (now Waldoboro, Maine)			open
+genthner-john-andrew-1759	John Andrew Genthner	1759 Broad Bay (now Waldoboro, Maine)		genthner-johannes-u		open
+genthner-johannes-u	Johannes Gentner					open
+miller-catherine-1768	Catherine Miller	abt 1768		miller-franck-d1805	mayer-anna-gertraud-1730	open
+miller-franck-d1805	Franck Muller		1805-02-21			open
+mayer-anna-gertraud-1730	Anna Gertraud Mayer	1730 Holtzhausen, Germany	1820-10-26			open
+creamer-john-1763	John Creamer	abt 1762 to 1764 Broad Bay (now Waldoboro, Maine)	1842-12-28			open
+siders-margaret-u	Margaret Siders					open
+miller-joseph-1938	Joseph Harold Miller	1938	2011	miller-joseph-sr-u	miller-marguerite-u	confirmed
+manso-barbara-1940	Barbara Anne Manso	1940	2026	manso-benjamin-1917	ahern-mary-elizabeth-1921	confirmed
+miller-joseph-sr-u	Joseph Harold Miller Sr.	bapt 1905		miller-frederick-u	callaghan-margaret-u	confirmed
+miller-marguerite-u	Marguerite Marie Dugan	abt 1899 to 1900 New York		dugan-william-u	oconnor-lucy-1869	confirmed
+miller-frederick-u	Frederick Miller	abt 1880 to 1881 Kettering, Northamptonshire, England		miller-william-u	collins-elizabeth-1856	confirmed
+dugan-william-u	William Dugan	abt 1868 Ireland				confirmed
+manso-benjamin-1917	Benjamin Manso Jr.	1917	2007	manso-benjamin-1892	alvarez-mary-1891	confirmed
+ahern-mary-elizabeth-1921	Mary Elizabeth "Betty" Ahern	1921	2011	ahern-francis-w-1895	ahern-margaret-1893	confirmed
+manso-benjamin-1892	Benigno (Benjamin) Manso Corbato	1892	1976	manso-francisco-u	manso-luisa-u	confirmed
+alvarez-mary-1891	María Álvarez Álvarez (Mary Manso)	abt 1892 Serín, Asturias, Spain	1965-11-10 Round Lake, New York	alvarez-manuel-u	alvarez-mary-1861	confirmed
+alvarez-mary-1861	María Álvarez Díaz	abt 1858 Serín, Asturias, Spain	1938-03-15 Mechanicville, New York	alvarez-fernandez-pedro-1816	diaz-muniz-maria-1822	confirmed
+alvarez-manuel-u	Manuel Álvarez Álvarez	abt 1851 Serín, Asturias, Spain	bef 1921-04-14	alvarez-valdes-manuel-1819	alvarez-acevedo-isabel-1818	confirmed
+manso-arthur-1921	Arthur J. Manso	1921	1976	manso-benjamin-1892	alvarez-mary-1891	confirmed
+ahern-francis-w-1895	Francis W. Ahern	1896-01-06 Granville, New York	1968-05-30 Troy, New York	ahern-john-u	brown-mary-u	confirmed
+ahern-margaret-1893	Margaret Whalen	1894-03 Whitehall, New York	1970-09-19 Albany, New York	whalen-michael-1873	flannery-catherine-1871	confirmed
+ahern-john-u	John P. Ahern	abt 1869 Ireland	1953-05-20 Hudson Falls, New York			confirmed
+brown-mary-u	Mary Brown	1869-08 Whitehall, New York	1931	brown-thomas-1838	osgood-matilda-1842	confirmed
+callaghan-margaret-u	Margaret Callaghan	abt 1880 to 1881 Manchester, England		callaghan-john-u	mccormack-ellen-1845	confirmed
+miller-william-u	William Miller	abt 1850 Bow Brickhill, Buckinghamshire, England		miller-daniel-1821	leach-elizabeth-1820	confirmed
+callaghan-john-u	John Callaghan	abt 1840 Ireland		callaghan-thomas-u		open
+miller-william-1902	William Miller	1902		miller-frederick-u	callaghan-margaret-u	confirmed
+miller-florence-1912	Florence Mary Miller	1912		miller-frederick-u	callaghan-margaret-u	confirmed
+miller-harry-1878	Harry Miller	1878-02 Bow Brickhill, Buckinghamshire, England		miller-william-u	collins-elizabeth-1856	confirmed
+dolton-caroline-1873	Caroline Dolton	abt 1873				confirmed
+oconnor-lucy-1869	Lucy F. O'Connor	abt 1869 New York	1931-02-14 Poughkeepsie, New York	oconnor-james-1846	oconnor-sarah-1847	confirmed
+oconnor-james-1846	James O'Connor	abt 1841 to 1846 Ireland		oconnor-michael-1810		confirmed
+oconnor-sarah-1847	Sarah Snyder	abt 1842 to 1847 New York		snyder-john-1813	snyder-margaret-1814	confirmed
+dugan-thomas-1898	Thomas B. Dugan	abt 1898 New York		dugan-william-u	oconnor-lucy-1869	confirmed
+dugan-james-1901	James Joseph Dugan	abt 1901 New York	1923-07 Poughkeepsie, New York	dugan-william-u	oconnor-lucy-1869	confirmed
+dugan-agnes-1903	Agnes E. Dugan	abt 1903		dugan-william-u	oconnor-lucy-1869	confirmed
+dugan-william-1905	William Dugan	abt 1905		dugan-william-u	oconnor-lucy-1869	confirmed
+dugan-lucy-1905	Lucy Dugan	abt 1905		dugan-william-u	oconnor-lucy-1869	confirmed
+dugan-rose-1908	Rose Dugan	abt 1908		dugan-william-u	oconnor-lucy-1869	confirmed
+dugan-sarah-1908	Sarah Dugan	abt 1908		dugan-william-u	oconnor-lucy-1869	confirmed
+oconnor-william-1865	William F. O'Connor	abt 1865 New York	1924-06-27 Kingston, New York	oconnor-james-1846	oconnor-sarah-1847	confirmed
+oconnor-agnes-1868	Agnes O'Connor	abt 1868 to 1870 Rosendale, New York	1937-05-05 Poughkeepsie, New York	oconnor-james-1846	oconnor-sarah-1847	confirmed
+oconnor-mary-1873	Mary O'Connor	abt 1873	1945-09-14 Poughkeepsie, New York	oconnor-james-1846	oconnor-sarah-1847	confirmed
+oconnor-margaret-u	Margaret O'Connor			oconnor-james-1846	oconnor-sarah-1847	confirmed
+oconnor-patrick-1884	Patrick O'Connor	abt 1884 New York		oconnor-james-1846	oconnor-sarah-1847	confirmed
+oconnor-maurice-u	Maurice O'Connor		bef 1931-02-16	oconnor-james-1846	oconnor-sarah-1847	confirmed
+manso-luisa-u	María Luisa Corbato					confirmed
+manso-alice-1923	Alice Manso	1923-08-10	1924-02-07 Mechanicville, New York	manso-benjamin-1892	alvarez-mary-1891	confirmed
+alvarez-celesto-1897	Celestino (Celesto) Álvarez Álvarez	abt 1896 to 1897	1980	alvarez-manuel-u	alvarez-mary-1861	confirmed
+alvarez-alvaro-1885	Álvaro Álvarez Álvarez	1885-03-06 Spain	1968-01-03	alvarez-manuel-u	alvarez-mary-1861	confirmed
+alvarez-joseph-u	José (Joseph) Álvarez Álvarez	abt 1882 to 1884 Gijón, Asturias, Spain		alvarez-manuel-u	alvarez-mary-1861	confirmed
+whalen-michael-1873	Michael E. Whalen	1873-02-27 Whitehall, New York	1944-05-03 Mechanicville, New York	whalen-james-1849	fleming-johanna-1853	confirmed
+flannery-catherine-1871	Catherine Flannery	abt 1871 Whitehall, New York	1934-03-22 Whitehall, New York	flannery-james-u	ryan-margaret-1847	confirmed
+whalen-james-1849	James Whalen	1847-02 Whitehall, New York	1932-06-02	whalen-james-1820	whalen-rose-1821	confirmed
+fleming-johanna-1853	Johanna Fleming	1852-05 Ireland	1927-05-21 Whitehall, New York			confirmed
+flannery-james-u	James Flannery	abt 1844 Ireland	abt 1879			confirmed
+ryan-margaret-1847	Margaret Ryan	1847-02-23 Upperchurch, County Tipperary, Ireland	1934-11-18 Whitehall, New York	ryan-william-u	carey-bridget-u	confirmed
+ryan-william-u	William Ryan					confirmed
+carey-bridget-u	Bridget Carey					confirmed
+flannery-mary-1873	Mary Elizabeth Flannery	1873-01-16 Whitehall, New York	1939-02-15 Whitehall, New York	flannery-james-u	ryan-margaret-1847	confirmed
+flannery-william-1875	William Edward Flannery	abt 1875 Fort Ann, New York	1941-08 Newark, New Jersey	flannery-james-u	ryan-margaret-1847	confirmed
+creeden-hannah-u	Hannah Creeden	Ireland				confirmed
+osullivan-m-u	M. O'Sullivan					confirmed
+leader-john-1803	John Leader (of Schull)	abt 1803 Ireland	1867 Lewiston, Maine			confirmed
+tobin-ellen-1813	Ellen Tobin	abt 1813 Ireland	1893-09-19 Lewiston, Maine	tobin-richard-u	mullins-margaret-u	confirmed
+tobin-richard-u	Richard Tobin	Ireland				open
+mullins-margaret-u	Margaret Mullins	Ireland				open
+leader-richard-1837	Richard Leader	bapt 1837-02-22 Schull, County Cork, Ireland	1915-07-05 Lewiston, Maine	leader-john-1803	tobin-ellen-1813	confirmed
+leader-mary-1839	Mary Leader	bapt 1839-08-16 Schull, County Cork, Ireland	1910-01-12 Lewiston, Maine	leader-john-1803	tobin-ellen-1813	confirmed
+leader-ellen-1846	Ellen Maria Leader	bapt 1846-02 Schull, County Cork, Ireland	1916-06-02 Hudson, Massachusetts	leader-john-1803	tobin-ellen-1813	confirmed
+leader-elizabeth-1852	Elizabeth Leader	abt 1850 to 1855 Ireland		leader-john-1803	tobin-ellen-1813	open
+leader-margaret-1854	Margaret T. Leader	bapt 1854-06-03 Schull, County Cork, Ireland	1944	leader-john-1803	tobin-ellen-1813	confirmed
+cooke-john-u	John Cooke	England				confirmed
+collins-elizabeth-1856	Elizabeth Collins	bapt 1856-02-14 Wavendon, Buckinghamshire, England		collins-josiah-1831	fossey-sarah-1834	confirmed
+miller-daniel-1821	Daniel Miller	bapt 1821-08-12 Bow Brickhill, Buckinghamshire, England	1890	miller-joseph-1778	miller-ann-u	confirmed
+leach-elizabeth-1820	Elizabeth Leach	bapt 1820-07-30 Bow Brickhill, Buckinghamshire, England	1890	leach-john-1797	beal-mary-u	confirmed
+miller-joseph-1778	Joseph Miller	abt 1772 to 1778 Bow Brickhill, Buckinghamshire, England		millard-stephen-u	clark-rachel-1744	confirmed
+miller-ann-u	Ann (wife of Joseph Miller)					confirmed
+leach-john-1797	John Leach	bapt 1797-07-10 Bow Brickhill, Buckinghamshire, England		leach-william-1771	leach-elizabeth-wife-u	confirmed
+beal-mary-u	Mary Beal		bef 1851			confirmed
+leach-william-1771	William Leach	abt 1771 Bow Brickhill, Buckinghamshire, England		leach-john-u	woodward-susannah-1737	confirmed
+leach-elizabeth-wife-u	Elizabeth (wife of William Leach)					confirmed
+millard-stephen-u	Stephen Millard					open
+clark-rachel-1744	Rachel Clark	bapt 1744-07-15 Bow Brickhill, Buckinghamshire, England		clark-henry-u	clark-sarah-u	open
+clark-henry-u	Henry Clark					open
+clark-sarah-u	Sarah (wife of Henry Clark)					open
+leach-john-u	John Leach					open
+woodward-susannah-1737	Susannah Woodward	bapt 1737-09-18 Bow Brickhill, Buckinghamshire, England		woodward-matthew-u	sinfield-sarah-u	open
+woodward-matthew-u	Matthew Woodward					open
+sinfield-sarah-u	Sarah Sinfield					open
+collins-josiah-1831	Josiah Jackson Collins	bapt 1831-08-28 Wavendon, Buckinghamshire, England		collins-john-1808	jackson-elizabeth-1802	open
+fossey-sarah-1834	Sarah Elizabeth Fossey	1834-01-31 Woburn, Bedfordshire, England		fossey-john-u	fossey-maria-u	open
+collins-john-1808	John Collins	abt 1808		collins-john-u	collins-elizabeth-u	open
+jackson-elizabeth-1802	Elizabeth Jackson	abt 1802				open
+collins-john-u	John Collins					open
+collins-elizabeth-u	Elizabeth (wife of John Collins)					open
+fossey-john-u	John Fossey		bef 1851			open
+fossey-maria-u	Maria (wife of John Fossey)	abt 1811 to 1814 Woburn, Bedfordshire, England				open
+mccormack-ellen-1845	Ellen McCormack	abt 1843 to 1848 Ireland		mccormack-matthew-u		open
+callaghan-thomas-u	Thomas Callaghan					open
+mccormack-matthew-u	Matthew McCormack					open
+callaghan-mary-ellen-1871	Mary Ellen Callaghan	abt 1871 Manchester, England		callaghan-john-u	mccormack-ellen-1845	confirmed
+oconnor-michael-1810	Michael O'Connor	abt 1810 Ireland				confirmed
+snyder-john-1813	John Snyder	abt 1811 to 1815 Germany				open
+snyder-margaret-1814	Margaret (wife of John Snyder)	abt 1810 to 1820 Germany				open
+whalen-james-1820	James Whalen Sr.	abt 1820 Ireland				confirmed
+whalen-rose-1821	Rose (wife of James Whalen Sr.)	abt 1821 Ireland				confirmed
+brown-thomas-1838	Thomas Brown	abt 1838 Ireland		brown-william-1800	brown-betsey-u	confirmed
+osgood-matilda-1842	Matilda Osgood	abt 1842 to 1843 Granville, New York	abt 1921	osgood-aaron-1760	osgood-jane-u	confirmed
+brown-william-1800	William Brown	abt 1793 to 1802 Ireland	bef 1866-06-21 Whitehall, New York			open
+brown-betsey-u	Betsey (wife of William Brown)	abt 1802 to 1806 Ireland				open
+osgood-aaron-1760	Aaron Osgood	abt 1760	bef 1852-01-27 Granville, New York			confirmed
+osgood-jane-u	Jane (second wife of Aaron Osgood)	abt 1806 to 1817 Ireland				confirmed
+alvarez-milagros-1900	Milagros Álvarez Álvarez	abt 1899 to 1900 Serín, Asturias, Spain		alvarez-manuel-u	alvarez-mary-1861	confirmed
+manso-francisco-u	Francisco Manso					confirmed
+alvarez-valdes-manuel-1819	Manuel Álvarez Valdés	abt 1819 Serín, Asturias, Spain		alvarez-valdes-juan-u	muniz-josefa-u	open
+alvarez-acevedo-isabel-1818	Isabel Álvarez Acevedo	abt 1818 Tacones, Asturias, Spain		alvarez-acevedo-jose-u	fernandez-cuesta-josefa-u	open
+alvarez-fernandez-pedro-1816	Pedro Álvarez Fernández	abt 1816 Serín, Asturias, Spain		alvarez-jose-u	fernandez-cuesta-manuela-u	open
+diaz-muniz-maria-1822	María Díaz Muñiz	abt 1822 Serín, Asturias, Spain		diaz-jose-u	muniz-teresa-u	open
+alvarez-valdes-juan-u	Juan Álvarez Valdés			alvarez-valdes-antonio-u	gonzalez-rodiles-barbara-u	open
+muniz-josefa-u	Josefa Muñiz			muniz-manuel-u	gonzalez-francisca-u	open
+alvarez-acevedo-jose-u	José Álvarez Acevedo					open
+fernandez-cuesta-josefa-u	Josefa Fernández Cuesta					open
+alvarez-jose-u	José Álvarez					open
+fernandez-cuesta-manuela-u	Manuela Fernández Cuesta					open
+diaz-jose-u	José Díaz					open
+muniz-teresa-u	Teresa Muñiz					open
+alvarez-valdes-antonio-u	Antonio Álvarez Valdés					open
+gonzalez-rodiles-barbara-u	Bárbara González Rodiles					open
+muniz-manuel-u	Manuel Muñiz					open
+gonzalez-francisca-u	Francisca González					open
+# end, 385 people, 2026-12-23

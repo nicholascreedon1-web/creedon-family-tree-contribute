@@ -1,0 +1,445 @@
+{
+ "packet_version": 2,
+ "contributor": {
+  "name": "Example Cousin",
+  "relationship": "EXAMPLE ONLY. Every person, record and event in this file is invented to show the format, including what it says about Richard."
+ },
+ "date": "2026-12-23",
+ "index_date": "2026-12-23",
+ "branch": "EXAMPLE ONLY: invented wife, son and father-in-law of Richard F. Leader of Lewiston",
+ "anchor": {
+  "tree_ids": [
+   "leader-richard-f-1867"
+  ],
+  "note": "Richard is on the tree as a son of William and Hannah Leader."
+ },
+ "check": {
+  "mode": "fresh-pass",
+  "summary": "6 claims: 2 confirmed, 2 corrected, 1 not confirmed, 1 wrong, 0 not checked",
+  "claims": [
+   {
+    "n": 1,
+    "about": "example-mary-1870",
+    "link": "spouse",
+    "to": "leader-richard-f-1867",
+    "claim": "Mary Example married Richard F. Leader at Lewiston on 14 June 1893",
+    "sources": [
+     "ex-marriage-1893"
+    ],
+    "seen_as": "image",
+    "read": "Richard F. Leader, 26, bottler ... Mary Example, 23",
+    "ties": [
+     "his age",
+     "his work as a bottler",
+     "his parents William and Hannah"
+    ],
+    "against": "Looked for another Richard Leader marrying in Maine from 1888 to 1900. None.",
+    "verdict": "confirmed",
+    "grade_after": "PROVEN",
+    "correction": ""
+   },
+   {
+    "n": 2,
+    "about": "leader-example-1895",
+    "link": "father",
+    "to": "leader-richard-f-1867",
+    "claim": "Example Leader, born February 1895, was a son of Richard F. Leader",
+    "sources": [
+     "ex-census-1900"
+    ],
+    "seen_as": "image",
+    "read": "Leader, Richard, head ... Example, son, Feb 1895",
+    "ties": [
+     "street",
+     "wife's name",
+     "Richard's work"
+    ],
+    "against": "Looked for a second Leader house in Lewiston in 1900 with a child of that name. None.",
+    "verdict": "corrected",
+    "grade_after": "PROVEN",
+    "correction": "Born February 1895, not 1896 as first noted."
+   },
+   {
+    "n": 3,
+    "about": "leader-example-1895",
+    "link": "mother",
+    "to": "example-mary-1870",
+    "claim": "His mother was Mary Example",
+    "sources": [
+     "ex-census-1900",
+     "ex-marriage-1893"
+    ],
+    "seen_as": "image",
+    "read": "Mary, wife, married 7 years, 1 child",
+    "ties": [
+     "married in 1893",
+     "one child born, one living",
+     "same house"
+    ],
+    "against": "No earlier wife of Richard found.",
+    "verdict": "confirmed",
+    "grade_after": "PROVEN",
+    "correction": ""
+   },
+   {
+    "n": 4,
+    "about": "example-mary-1870",
+    "link": "father",
+    "to": "example-john-1841",
+    "claim": "Mary was a daughter of John Example of Bath",
+    "sources": [
+     "ex-index-1880"
+    ],
+    "seen_as": "index",
+    "read": "Example, John, 39; Mary, dau., 10",
+    "ties": [
+     "her age",
+     "her given name"
+    ],
+    "against": "One other Mary Example of the same age is in Portland in 1880.",
+    "verdict": "not confirmed",
+    "grade_after": "LIKELY",
+    "correction": "Only two facts tie this girl to Richard's wife."
+   },
+   {
+    "n": 5,
+    "about": "change 1",
+    "link": "change",
+    "to": "",
+    "claim": "Richard F. Leader died on 9 November 1928",
+    "sources": [
+     "ex-obit-1928"
+    ],
+    "seen_as": "image",
+    "read": "Richard F. Leader ... died Friday at his home",
+    "ties": [
+     "wife Mary",
+     "brother Daniel",
+     "street"
+    ],
+    "against": "No later directory lists him.",
+    "verdict": "corrected",
+    "grade_after": "PROVEN",
+    "correction": "The notice is dated Saturday the 10th, so Friday is the 9th."
+   },
+   {
+    "n": 6,
+    "about": "example-john-1841",
+    "link": "father",
+    "to": "",
+    "claim": "John's father was the Rev. Thomas Example of Bath",
+    "sources": [
+     "ex-tree"
+    ],
+    "seen_as": "index",
+    "read": "Rev. Thomas Example, children not listed",
+    "ties": [],
+    "against": "His will of 1870 names three daughters and no son.",
+    "verdict": "wrong",
+    "grade_after": "",
+    "correction": ""
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "example-mary-1870",
+   "name": "Mary Example",
+   "sex": "F",
+   "born": {
+    "date": "abt 1870",
+    "place": "Bath, Maine"
+   },
+   "died": {
+    "date": "1931-04-02",
+    "place": "Lewiston, Maine"
+   },
+   "father": "example-john-1841",
+   "mother": "",
+   "spouses": [
+    {
+     "id": "leader-richard-f-1867",
+     "date": "1893-06-14",
+     "place": "Lewiston, Maine"
+    }
+   ],
+   "bio": "She married Richard F. Leader at Lewiston on 14 June 1893 and was living with him there in 1900. She may be the Mary, aged 10, whom an index of the 1880 census lists with John Example at Bath, but no record found so far names her parents.",
+   "grade": "PROVEN",
+   "sources": [
+    "ex-marriage-1893",
+    "ex-census-1900"
+   ],
+   "death_evidence": [],
+   "possible_match": "",
+   "match_note": ""
+  },
+  {
+   "id": "leader-example-1895",
+   "name": "Example Leader",
+   "sex": "M",
+   "born": {
+    "date": "1895-02",
+    "place": "Lewiston, Maine"
+   },
+   "died": {
+    "date": "1962",
+    "place": ""
+   },
+   "father": "leader-richard-f-1867",
+   "mother": "example-mary-1870",
+   "spouses": [],
+   "bio": "The 1900 census lists him, aged 5, as a son in the house of Richard and Mary Leader. The year of his death comes from a transcription of a gravestone.",
+   "grade": "PROVEN",
+   "sources": [
+    "ex-census-1900",
+    "ex-stone"
+   ],
+   "death_evidence": [
+    "ex-stone"
+   ],
+   "possible_match": "",
+   "match_note": ""
+  },
+  {
+   "id": "example-john-1841",
+   "name": "John Example",
+   "sex": "M",
+   "born": {
+    "date": "abt 1841",
+    "place": ""
+   },
+   "died": {
+    "date": "",
+    "place": ""
+   },
+   "father": "",
+   "mother": "",
+   "spouses": [],
+   "bio": "An index of the 1880 census lists him, 39, at Bath with a daughter Mary, 10. That she is the Mary who married Richard Leader fits by name and age, and no record states it.",
+   "grade": "LIKELY",
+   "sources": [
+    "ex-index-1880"
+   ],
+   "death_evidence": [],
+   "possible_match": "",
+   "match_note": ""
+  }
+ ],
+ "changes": [
+  {
+   "tree_id": "leader-richard-f-1867",
+   "field": "died.date",
+   "current": "",
+   "proposed": "1928-11-09",
+   "reason": "An obituary names him with his wife Mary and his brother Daniel, which ties it to the Richard on the tree.",
+   "grade": "PROVEN",
+   "sources": [
+    "ex-obit-1928"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "ex-marriage-1893",
+   "title": "Lewiston marriage register, 1893, page 88, entry for Richard F. Leader and Mary Example",
+   "author": "City of Lewiston",
+   "year": 1893,
+   "url": "https://example.org/marriage",
+   "kind": "record",
+   "access": "free-account",
+   "accessed": "2026-12-22",
+   "quote": "Richard F. Leader ... Mary Example"
+  },
+  {
+   "id": "ex-census-1900",
+   "title": "1900 US census, Lewiston, Maine, district 12, sheet 4, lines 20 to 22",
+   "author": "US Census Bureau",
+   "year": 1900,
+   "url": "https://example.org/census",
+   "kind": "census",
+   "access": "open",
+   "accessed": "2026-12-22",
+   "quote": "Example, son, Feb 1895"
+  },
+  {
+   "id": "ex-stone",
+   "title": "Transcription of gravestones, Example Cemetery, Lewiston, row 7",
+   "author": "county cemetery list",
+   "year": null,
+   "url": "https://example.org/cemetery",
+   "kind": "web",
+   "access": "open",
+   "accessed": "2026-12-22",
+   "quote": "1895 1962"
+  },
+  {
+   "id": "ex-index-1880",
+   "title": "Index of the 1880 US census, Bath, Maine, page 14, household of John Example",
+   "author": "US Census Bureau",
+   "year": 1880,
+   "url": "https://example.org/index1880",
+   "kind": "census",
+   "access": "open",
+   "accessed": "2026-12-22",
+   "quote": "Mary, dau., 10"
+  },
+  {
+   "id": "ex-obit-1928",
+   "title": "Obituary of Richard F. Leader, Lewiston Evening Example, 10 November 1928, page 2",
+   "author": "Lewiston Evening Example",
+   "year": 1928,
+   "url": "https://example.org/obituary",
+   "kind": "newspaper",
+   "access": "open",
+   "accessed": "2026-12-23",
+   "quote": "died Friday at his home"
+  },
+  {
+   "id": "ex-tree",
+   "title": "Online family tree of the Examples of Bath, seen 2026",
+   "author": "unnamed member",
+   "year": 2026,
+   "url": "https://example.org/tree",
+   "kind": "tree",
+   "access": "open",
+   "accessed": "2026-12-23",
+   "quote": ""
+  }
+ ],
+ "stories": [
+  {
+   "year": 1893,
+   "date": "14 June 1893",
+   "title": "A wedding between shifts",
+   "text": "Richard Leader, a bottler, married Mary Example at Lewiston on a Wednesday in June 1893. The register gives his age as 26 and hers as 23. Seven years later the census found them with one small boy.",
+   "people": [
+    "leader-richard-f-1867",
+    "example-mary-1870"
+   ],
+   "sources": [
+    "ex-marriage-1893",
+    "ex-census-1900"
+   ]
+  }
+ ],
+ "images": [
+  {
+   "file": "census-1900-leader-household.jpg",
+   "title": "The Leader household in 1900",
+   "source_url": "https://example.org/census",
+   "holder": "National Archives film on archive.org",
+   "licence": "public domain",
+   "may_publish": true,
+   "people": [
+    "leader-richard-f-1867",
+    "example-mary-1870",
+    "leader-example-1895"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "about": "Mary's mother",
+   "note": "The 1880 index lists an Ann, 35, in John's house. Not tied to anything else yet.",
+   "sources": [
+    "ex-index-1880"
+   ]
+  }
+ ],
+ "rejected": [
+  {
+   "claim": "John Example was a son of the Rev. Thomas Example of Bath",
+   "why": "An online tree says so with no source, and Thomas's will of 1870 names three daughters and no son.",
+   "sources": [
+    "ex-tree"
+   ]
+  }
+ ],
+ "family_knowledge": [
+  {
+   "about": "leader-example-1895",
+   "died": "yes",
+   "said_by": "a grandchild",
+   "words": "He kept bees and never talked about his mother's people."
+  }
+ ],
+ "generation_table": [
+  {
+   "person": "leader-example-1895",
+   "born": "February 1895",
+   "died": "1962",
+   "spouse": "",
+   "parents": "Richard F. Leader and Mary Example",
+   "grade": "PROVEN",
+   "proof": "1900 census"
+  },
+  {
+   "person": "example-mary-1870",
+   "born": "about 1870",
+   "died": "2 April 1931",
+   "spouse": "Richard F. Leader",
+   "parents": "John Example (likely)",
+   "grade": "PROVEN",
+   "proof": "marriage register 1893"
+  },
+  {
+   "person": "example-john-1841",
+   "born": "about 1841",
+   "died": "",
+   "spouse": "",
+   "parents": "",
+   "grade": "LIKELY",
+   "proof": "index of the 1880 census"
+  }
+ ],
+ "line_ends": [
+  {
+   "person": "example-john-1841",
+   "missing": "parents",
+   "state": "waiting",
+   "attempts": 2,
+   "tried": [
+    "1 spellings: Exampel and Ensample, 1850 to 1880, empty",
+    "2 later records: Maine death index 1892 to 1922, two men of the name, neither tied",
+    "3 brothers and sisters: none known yet",
+    "4 censuses: 1850 and 1860 for Bath, empty",
+    "5 church: Bath parish book 1838 to 1845, empty",
+    "6 wills: Bath probate index to 1900, empty",
+    "7 same record elsewhere: 1880 page images not found on an open site",
+    "8 a person: asked for Mary's death certificate"
+   ],
+   "would_settle": "Mary's death certificate of 1931, which should name both her parents"
+  }
+ ],
+ "searched_without_success": [
+  "Searched the Maine marriage index from 1865 to 1870 for a John Example at Bath. Nothing."
+ ],
+ "access_requests": [
+  {
+   "what": "Maine death certificate for Mary Leader, 2 April 1931",
+   "why": "It should name her parents",
+   "unlocks": "Proof of John, and one more generation",
+   "who": "the contributor",
+   "needs": "letter",
+   "asked": "2026-12-23",
+   "last_step": "Request drafted for them to post",
+   "reference": "",
+   "status": "later"
+  }
+ ],
+ "living_links": [
+  {
+   "id": "cousin-example",
+   "name": "Example Cousin",
+   "sex": "F",
+   "father": "leader-example-1895",
+   "mother": "",
+   "adult": "yes",
+   "own_view": "yes"
+  }
+ ],
+ "notes_for_maintainer": [],
+ "next_steps": [
+  "When the 1931 certificate comes, compare its parents with the 1880 household at Bath."
+ ]
+}
