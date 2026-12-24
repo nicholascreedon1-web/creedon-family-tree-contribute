@@ -4,7 +4,7 @@ As of 2026-12-23. The website's Summary page has the newest version: https://cre
 
 Settling one of these does the tree more good than adding a new branch. Turn it into a plain question for the relative, such as "Do you know if anyone kept a death certificate?"
 
-- Jack Creedon's mother. She is recorded as Hannah Creeden, born in Ireland. Her parents and her home are not known. This is already being followed up on the owner's side, so ask Nick what has been found before starting on it.
+- Jack Creedon's mother. She is very likely Hannah Creeden, born in Ireland, but no record says so outright. Her parents and her home are not known. This is already being followed up on the owner's side, so ask Nick what has been found before starting on it.
 - Hannah Sullivan's family. Her death record gives her father only as M. O'Sullivan. The Catholic registers at Bath or Lewiston may have her marriage to William, from about 1864 to 1866, and might say where in Ireland she came from.
 - William Leader's baptism. It should be in the books of Schull West between 1840 and 1845, but it is not in the index, and the pages need to be read one by one. The register for the neighboring parish of Schull East goes back to 1807 and may have Ellen Tobin's baptism, about 1813.
 - The early families of Waldoboro. A library copy of Broad Bay Pioneers should be checked for the Gross, Genthner and Creamer pages. The marriage record of John Gross and Betsy Genthner, about 1865, would prove who their parents were.
